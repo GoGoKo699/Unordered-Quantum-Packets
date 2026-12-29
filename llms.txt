@@ -1,0 +1,14 @@
+# Quantum payload in an unordered batch
+
+**How many qubits fit in n packets of dimension n if the receiver never learns their order?** Even after an arbitrary fixed fraction α below half disappears, the optimal leading payload is (½−α)n log₂ n qubits with vanishing entanglement error.
+
+Read README.md for the physical question and resource costs.
+For the theorem and its assumptions use science/model.md (What survives an unknown permutation?).
+For derivations use science/proof.md (An overlap converse and an invariant encoding).
+For the learning sequence use learning/README.md, M01 through M30.
+For attribution use references/RELATED_WORK.md and references/sources.json.
+Run python3 verification/check.py with Python 3.10 or later.
+
+At n=8 the largest unitary factor has dimension 50,688, while the fully symmetric one has dimension 6,435. The check verifies the dimension identities. Recovery after loss uses the separate branching and concentration argument.
+
+Reproduction instructions — verification/README.md
