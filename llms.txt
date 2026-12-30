@@ -12,3 +12,7 @@ Run python3 verification/check.py with Python 3.10 or later.
 At n=8 the largest unitary factor has dimension 50,688, while the fully symmetric one has dimension 6,435. The check verifies the dimension identities. Recovery after loss uses the separate branching and concentration argument.
 
 Reproduction instructions — verification/README.md
+
+## Two unordered bags in an unknown frame
+
+Use science/two-bags.md for the common Littlewood–Richardson register, both loss branchings and the rate bound. For the compressed survivor purity and recovery see https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/main/science/two-bag-purity.md. The guarantee is uniform over fixed cuts in the first bag. It gives an achievable rate with no efficiency or positive-loss optimality claim. Run python3 verification/check_bag_rate.py for the integer certificates and see learning/README.md for the extension exercise.

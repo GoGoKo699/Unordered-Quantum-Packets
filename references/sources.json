@@ -28,5 +28,23 @@
     "title": "Representation Theory",
     "url": "https://doi.org/10.1007/978-1-4612-0979-9",
     "role": "Schur–Weyl duality, branching and tensor product multiplicities are representation-theoretic inputs."
+  },
+  {
+    "authors": "I. Pak, G. Panova and D. Yeliussizov",
+    "title": "On the largest Kronecker and Littlewood–Richardson coefficients",
+    "url": "https://arxiv.org/abs/1804.04693",
+    "role": "Asymptotic multiplicity bounds."
+  },
+  {
+    "authors": "Y. Ouyang",
+    "title": "Permutation-invariant quantum coding for quantum deletion channels",
+    "url": "https://arxiv.org/abs/2102.02494",
+    "role": "Deletion correction using permutation invariance."
+  },
+  {
+    "authors": "J. Watrous",
+    "title": "The Theory of Quantum Information",
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/",
+    "sections": "§§2.2, 3.2, 7.1–7.2"
   }
 ]
