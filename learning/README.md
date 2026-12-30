@@ -51,3 +51,11 @@ Twelve steps identify the surviving algebra and the task before turning to the t
 | M30 | [Which savings survive deletion?](../science/proof.md) | Compare the achieved logarithm with the compressed overlap. | M29 |
 
 [Overview](../README.md) · [Bibliography](../references/RELATED_WORK.md) · [Worked check](../verification/check.py)
+
+## Two unordered bags
+
+For this extension read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, standard manuscript, §§7.1–7.2 for the permutation algebra and Haar measure, then §3.2 for purification-based recovery. The decomposition into two coupling orders is developed in the [two-bag proof](../science/two-bags.md).
+
+- **After M06–M09**, decompose each bag and then couple its unitary register to the other bag. Identify the three factors on which the nuisance actions act. Replacing the common unitary by two independent unitaries removes the joint quantum register entirely.
+- **After M20–M24**, use n = 6 and t = 3 as a branching exercise. In shape (3,2,1), both lower shapes (2,1) give two copies. Each has weight 4/16. Counting just one copy would lose a quarter of the trace. Check both restrictions with [the tableau program](../verification/check_bag_rate.py).
+- **After M25–M30**, compare the Kraus count with the [survivor row bound](https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/main/science/two-bag-purity.md#the-row-bound). The first copy index counts columns, but multiplying a contraction by its adjoint bounds their sum. Identify the cancelled binomial and divide the payload by 2n for a rate per physical packet.

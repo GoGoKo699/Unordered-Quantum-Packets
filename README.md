@@ -6,6 +6,12 @@ Writing a separate address on every packet would exhaust the local dimension. In
 
 A random subspace argument establishes existence. The code requires collective operations with no efficient implementation guarantee. There is no shared key, entangled assistant or record of the hidden pattern.
 
+## Two bags with no shared frame
+
+Suppose two labelled bags each hold n packets of dimension 2n. Independently scramble the bags and apply one common unknown unitary. Even if any ⌊n/8⌋ packets disappear from the first bag, one code transmits ⌊n/10⌋ qubits with exponentially small entanglement infidelity. Only the bags and their sizes are identified.
+
+The [two-bag proof](science/two-bags.md) finds a joint Littlewood–Richardson multiplicity and follows both branchings through the deletion. [Reference-Free Erasure Coding](https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/main/science/two-bag-purity.md) bounds the resulting survivor purity and derives recovery without the missing positions. The positive-loss rate is a lower bound. [Check the finite bound](verification/README.md#two-bags) · [Learning exercise](learning/README.md#two-unordered-bags)
+
 ## Read the argument
 
 - [What survives an unknown permutation?](science/model.md)
